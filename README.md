@@ -19,12 +19,7 @@ SQL (including window functions)
 
 Power BI (DAX, filters, dynamic reports)
 
-🌱 How I learn
 
 I enjoy learning in public, documenting my thinking, and improving my projects over time.
 
-🤝 Let’s connect
 
-💼 LinkedIn
-
-💻 GitHub
