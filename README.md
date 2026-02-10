@@ -1,16 +1,30 @@
-## Hi there 👋
+👋 Hi, I’m Lutfullox
 
-<!--
-**alcoder06/alcoder06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a data analytics student with a strong curiosity for understanding how numbers explain real-world behavior.
+I’m drawn to data because it combines logic, storytelling, and decision-making 🧠📊
 
-Here are some ideas to get you started:
+🔍 What I’m working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hands-on analytics projects involving data cleaning, exploratory data analysis (EDA), and interactive dashboards
+
+Turning raw datasets into clear, decision-ready insights
+
+🛠 Tools & Technologies
+
+Python (OOP, Pandas, NumPy, Matplotlib, Seaborn)
+
+Excel (advanced pivot tables & charts)
+
+SQL (including window functions)
+
+Power BI (DAX, filters, dynamic reports)
+
+🌱 How I learn
+
+I enjoy learning in public, documenting my thinking, and improving my projects over time.
+
+🤝 Let’s connect
+
+💼 LinkedIn
+
+💻 GitHub
